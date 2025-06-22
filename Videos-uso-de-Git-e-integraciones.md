@@ -1,3 +1,3 @@
-# Videos de uso de Git intteresantes:
+# Videos de uso de Git interesantes:
 
 - Integración Github   Slack   Jira (45min): [Video](https://www.youtube.com/watch?v=Dwirv9_3Nfs&quot)
