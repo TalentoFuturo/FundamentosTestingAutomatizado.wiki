@@ -1,4 +1,4 @@
-# Manual escencial de GIT
+# Tutorial escencial de GIT
 
 Una guía rápida para comenzar a usar el control de versiones distribuido con Git.  
 *(Válido para Windows, macOS y Linux; todos los comandos se ejecutan en la terminal).*
