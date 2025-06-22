@@ -200,6 +200,8 @@ git push origin v1.1.0
 
 - Documentación oficial: <https://git-scm.com/doc>  
 - Documentación Atlassian, en mi opinión la forma más fácil de verlo: https://www.atlassian.com/es/git/tutorials/comparing-workflows/feature-branch-workflow
+- Documentacion oficial GitHub: https://docs.github.com/en
+
 ---
 
 ### Comandos esenciales de un vistazo
