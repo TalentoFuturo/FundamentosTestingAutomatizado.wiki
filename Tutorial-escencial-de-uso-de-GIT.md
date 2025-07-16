@@ -51,6 +51,7 @@ git config --global init.defaultBranch main     # Rama principal “main”
 ```bash
 mkdir mi-proyecto && cd mi-proyecto
 git init
+git clone https://github.com/TalentoFuturo/FundamentosTestingAutomatizado.git
 ```
 
 ---
